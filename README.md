@@ -1,5 +1,9 @@
 # Arquiteto de Ofertas
 
+<p align="center">
+  <img src="assets/banner.png" alt="Arquiteto de Ofertas — 6 Agentes, Do Zero ao Lancamento" width="100%">
+</p>
+
 **Sistema completo de 6 agentes para criacao de produtos digitais low ticket — do zero ao lancamento.**
 
 Uma skill para [Claude Code](https://docs.anthropic.com/en/docs/claude-code) que transforma uma ideia em um produto digital pronto para vender, com pesquisa de mercado, copy, pagina de vendas, criativos e estrategia de anuncios.
